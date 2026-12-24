@@ -1,9 +1,13 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"msc-desc": "وکی صفحیاں وچ کیلنڈر شامل کرݨ کیتے <code>&lt;mscalendar&gt;</code> ٹیگ شامل کریندا ہے",
+	"msc-noname": "ہر تقویم دا ناں ہووݨا چاہیدا ہے",
+	"msc-notfirstday": "توجہ، ایہ ول ول تھیوݨ آلا واقعہ ہے",
 	"msc-change": "تصدیق",
 	"msc-remove": "ایہ ایونٹ مٹاؤ",
 	"msc-create": "تصدیق",
